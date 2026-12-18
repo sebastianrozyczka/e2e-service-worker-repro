@@ -1,0 +1,18 @@
+{
+  "name": "e2e-service-worker-repro",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.8.0"
+  },
+  "scripts": {
+    "test": "e2e run",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@e2e-dev/web": "0.18.0-nightly-20261218142821",
+    "@types/node": "24.19.5",
+    "e2e": "0.27.0-nightly-20261218142821",
+    "typescript": "7.1.2"
+  }
+}
