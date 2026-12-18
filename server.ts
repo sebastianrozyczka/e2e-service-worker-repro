@@ -66,7 +66,6 @@ const routes: Record<string, (request: IncomingMessage) => Reply> = {
   '/sw.js': () => text(worker, { 'content-type': 'text/javascript' }),
   '/user-agent': (request) => text(request.headers['user-agent'] ?? ''),
   '/accept-language': (request) => text(request.headers['accept-language'] ?? ''),
-  '/routed': () => text('network'),
   '/secret': secret,
 };
 
