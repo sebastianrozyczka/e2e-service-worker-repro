@@ -2,7 +2,7 @@
 
 On [e2e](https://github.com/e2e-inc/e2e)'s CDP Chromium engine, requests a service worker sends skip the target's `userAgent`, `locale` and `app.basicAuth`. No API key needed.
 
-Issue: TBD
+Issue: [e2e-inc/e2e#3421](https://github.com/e2e-inc/e2e/issues/3421)
 
 ```bash
 npm install
